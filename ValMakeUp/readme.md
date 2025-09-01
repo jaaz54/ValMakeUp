@@ -1,0 +1,4 @@
+ValMakeUp es una pagina web del emprendimiento de mi prima , donde se realizara la venta de maquillajes. Los clientes podran leer nuestras reseñas , tienen la opcion de realizar cualquier consulta que deseen y saben donde nos encontramos. 
+En un futuro se le agregara la opcion de realizar envios a todo el pais. 
+En la pagina principal se puede apreciar los productos destacados del emprendimiento y si quieren ver mas proximamente van a ser direccionados a una parte de la pagina que solo se muestre ese producto especifico y no todos. 
+Nuestros clientes tambien tienen la opcion de ver donde nos encontramos y asi saber si podemos coordinar un encuentro para entregarles el pedido personalmente. 
